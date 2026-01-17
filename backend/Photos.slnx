@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Photos.App/Photos.App.csproj" />
+  <Project Path="Photos.Data/Photos.Data.csproj" />
+  <Project Path="Photos.Host/Photos.Host.csproj" />
+</Solution>

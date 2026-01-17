@@ -1,0 +1,6 @@
+@Photos.Host_HostAddress = http://localhost:5274
+
+GET {{Photos.Host_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
